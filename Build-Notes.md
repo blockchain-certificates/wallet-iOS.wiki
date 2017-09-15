@@ -1,6 +1,9 @@
 Curious what's changed between each build? Each Release? These are the detailed notes for each numbered build of the iOS wallet app.
 
 # Up next: 2.1.0
+## Build 103
+Adds in the App Store icon to the binary asset catalog. This fixes a warning during app archive & submission.
+
 ## Build 102
 Merges all the xcode9 code into master. This *should* have no actual code changes from build 101.
 
