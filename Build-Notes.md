@@ -1,6 +1,6 @@
 Curious what's changed between each build? Each Release? These are the detailed notes for each numbered build of the iOS wallet app.
 
-# Up next: 2.1.0
+# Released: 2.1.0
 ## Build 103
 Adds in the App Store icon to the binary asset catalog. This fixes a warning during app archive & submission.
 
@@ -20,9 +20,6 @@ Fixes a hanging issue where if you tried to deep link into a web-auth flow while
 * First testable release with Codable models (certificates, issuers, etc)
 * First testable release with UI tests starting in known good state
 * Fixes [#642](https://github.com/learningmachine/learningmachine-cts/issues/642)
-
-# Up next: 2.0.7
-This is reserved in case there are any other hot fixes needed before 2.1.0
 
 # Released: 2.0.6
 ## Build 97
