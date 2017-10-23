@@ -1,4 +1,8 @@
 Curious what's changed between each build? Each Release? These are the detailed notes for each numbered build of the iOS wallet app.
+# Developing: 2.2.0
+# Build 107
+This has early support for Issuing Estimates. 
+Verifying some mainnet certificates will fail with "Invalid public key" error message -- this is known and caught in tests. 
 
 # Released: 2.1.1
 # Build 106
