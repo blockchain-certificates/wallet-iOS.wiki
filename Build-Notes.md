@@ -1,5 +1,9 @@
 Curious what's changed between each build? Each Release? These are the detailed notes for each numbered build of the iOS wallet app.
 # Developing: 2.2.0
+## Build 110
+* Improved error logging for add issuer errors
+* Adds a special error when the add issuer fails due to an invalid nonce.
+
 ## Build 109
 First build with self-logging functionality. Added action in Settings to share a log file with someone.
 
