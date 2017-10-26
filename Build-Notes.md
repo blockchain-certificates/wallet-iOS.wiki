@@ -1,23 +1,23 @@
 Curious what's changed between each build? Each Release? These are the detailed notes for each numbered build of the iOS wallet app.
 # Developing: 2.2.0
-# Build 109
+## Build 109
 First build with self-logging functionality. Added action in Settings to share a log file with someone.
 
-# Build 108
+## Build 108
 Fixes the underlying decoder bugs that surfaced in build 107. This has issuing estimates support with no known issues.
 
-# Build 107
+## Build 107
 This has early support for Issuing Estimates. 
 Verifying some mainnet certificates will fail with "Invalid public key" error message -- this is known and caught in tests. 
 
 # Released: 2.1.1
-# Build 106
+## Build 106
 * Fixed an issue with double-web-auth test caused by the last fix.
 
-# Build 105
+## Build 105
 * Fixed a bug where clicking on a universal link before going through the onboarding flow would assume a passphrase for you and auto-submit a public key. Now we let you finish onboarding, then add the issuer.
 
-# Build 104
+## Build 104
 * Fixes a constraint issue that caused the bottom tab bar to appear too low on an iPhone X display.
 
 # Released: 2.1.0
