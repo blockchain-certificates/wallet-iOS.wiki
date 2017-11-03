@@ -1,5 +1,11 @@
 Curious what's changed between each build? Each Release? These are the detailed notes for each numbered build of the iOS wallet app.
 # Developing: 2.2.0
+## Build 112
+Debug flag removed from settings menu.
+
+## Build 111
+Logging for additional screens added: add issuer, add certificate, view certificate. Debug flag enabled. 
+
 ## Build 110
 * Improved error logging for add issuer errors
 * Adds a special error when the add issuer fails due to an invalid nonce.
